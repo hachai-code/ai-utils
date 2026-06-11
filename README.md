@@ -36,3 +36,4 @@ From another uv project:
 ```bash
 uv add --editable ../ai-utils
 ```
+# ai-utils
